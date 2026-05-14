@@ -1,0 +1,259 @@
+.cartWrapper {
+    background-color: #fff;
+    padding: 40px 0;
+    min-height: 100vh;
+}
+
+.cartContainer {
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tableHeader {
+    display: flex;
+    background-color: #f2f2f2;
+    padding: 15px 20px;
+    font-weight: 600;
+    color: #333;
+}
+
+.cartRow {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.colProduct,
+.productCell {
+    flex: 4;
+    display: flex;
+    align-items: center;
+}
+
+.colPrice,
+.priceCell {
+    flex: 2;
+    text-align: center;
+    color: #555;
+}
+
+.colQty,
+.qtyCell {
+    flex: 2;
+    text-align: center;
+}
+
+.colTotal,
+.totalCell {
+    flex: 2;
+    text-align: center;
+    color: #555;
+}
+
+.colAction,
+.actionCell {
+    flex: 1;
+    text-align: center;
+}
+
+.imgBox {
+    width: 70px;
+    height: 70px;
+    background: #f9f9f9;
+    padding: 5px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+
+.imgBox img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.qtyBox {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.qtyBox button {
+    padding: 5px 12px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.deleteBtn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666;
+    font-size: 18px;
+}
+
+.cartFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.continueBtn {
+    background: none;
+    border: none;
+    color: #333;
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.checkoutBtn {
+    background-color: #ff5252;
+    color: #fff;
+    padding: 12px 40px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 30px;
+}
+
+.emptyMsg {
+    text-align: center;
+    padding: 40px;
+    color: #888;
+}
+
+.cartWrapper {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: #fff;
+    padding: 40px 0;
+}
+
+.cartContainer {
+    width: 95%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (min-width: 2560px) {
+    .cartContainer {
+        max-width: 1600px;
+    }
+
+    .itemName {
+        font-size: 22px;
+    }
+
+    .grandTotal {
+        font-size: 24px;
+    }
+
+    .checkoutBtn {
+        padding: 18px 50px;
+        font-size: 18px;
+    }
+}
+
+
+@media (max-width: 768px) {
+
+    .tableHeader {
+        display: none;
+    }
+
+
+    .cartRow {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px;
+        border: 1px solid #ececec;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        position: relative;
+        gap: 12px;
+    }
+
+
+    .productCell {
+        width: 100%;
+        border-bottom: 1px solid #f5f5f5;
+        padding-bottom: 10px;
+        flex: none;
+    }
+
+
+    .actionCell {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        flex: none;
+    }
+
+
+    .priceCell,
+    .qtyCell,
+    .totalCell {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex: none;
+        text-align: left;
+    }
+
+    .priceCell::before {
+        content: "Price:";
+        font-weight: 700;
+        color: #253d4e;
+    }
+
+    .qtyCell::before {
+        content: "Quantity:";
+        font-weight: 700;
+        color: #253d4e;
+    }
+
+    .totalCell::before {
+        content: "Subtotal:";
+        font-weight: 700;
+        color: #253d4e;
+    }
+
+    .cartFooter {
+        flex-direction: column;
+        gap: 25px;
+        align-items: center;
+        margin-top: 30px;
+    }
+
+    .checkoutAction {
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .checkoutBtn {
+        width: 80%;
+        margin-top: 10px;
+    }
+
+    .grandTotal {
+        margin-left: 190px;
+    }
+
+    .continueBtn {
+        order: 2;
+    }
+}

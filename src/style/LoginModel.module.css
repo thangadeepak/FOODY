@@ -1,0 +1,155 @@
+.modalOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(5px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 3000;
+    animation: fadeInOverlay 0.4s ease-out;
+}
+
+@keyframes fadeInOverlay {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.loginCard {
+    background: #ebecf0;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 24px;
+    position: relative;
+    box-shadow: -6px -6px 12px #ffffff, 6px 6px 12px #c8c8cc;
+    animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    color: #4a4a4a;
+    border: none;
+}
+
+@keyframes popIn {
+    from { opacity: 0; transform: translateY(40px) scale(0.9); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.closeBtn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: #ebecf0;
+    border: none;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #999;
+    cursor: pointer;
+    box-shadow: -2px -2px 5px #ffffff, 2px 2px 5px #c8c8cc;
+    transition: all 0.2s ease;
+}
+
+.closeBtn:hover {
+    color: #ff4d4d;
+}
+
+.closeBtn:active {
+    box-shadow: inset -2px -2px 5px #ffffff, inset 2px 2px 5px #c8c8cc;
+}
+
+.logoSection {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logoSection img {
+    max-width: 150px;
+    transition: transform 0.3s ease;
+}
+
+.logoSection img:hover {
+    transform: scale(1.05);
+}
+
+.inputGroup {
+    margin-bottom: 20px;
+}
+
+.inputGroup label {
+    display: block;
+    font-weight: 600;
+    color: #666;
+    margin-bottom: 12px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.inputGroup input {
+    width: 100%;
+    padding: 14px 15px;
+    background: #ebecf0;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    color: #333;
+    font-size: 15px;
+    box-shadow: inset -3px -3px 6px #ffffff, inset 3px 3px 6px #c8c8cc;
+    transition: all 0.2s ease;
+}
+
+.inputGroup input:focus {
+    box-shadow: inset -5px -5px 10px #ffffff, inset 5px 5px 10px #c8c8cc;
+}
+
+.actionRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 35px;
+}
+
+.loginBtn {
+    background: #ebecf0;
+    color: #ff4d4d;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: -4px -4px 8px #ffffff, 4px 4px 8px #c8c8cc;
+    transition: all 0.2s ease;
+}
+
+.loginBtn:hover {
+    color: #ff3333;
+}
+
+.loginBtn:active {
+    box-shadow: inset -4px -4px 8px #ffffff, inset 4px 4px 8px #c8c8cc;
+    transform: translateY(2px);
+}
+
+.signupLink {
+    color: #888;
+    font-weight: 700;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.signupLink:hover {
+    color: #ff4d4d;
+}
+
+@media (max-width: 500px) {
+    .loginCard {
+        margin: 20px;
+        padding: 30px 20px;
+    }
+}

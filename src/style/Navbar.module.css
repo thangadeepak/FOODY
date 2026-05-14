@@ -1,0 +1,168 @@
+.headerWrapper {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.topBar {
+    border-bottom: 1px solid #f0f0f0;
+    padding: 10px 20px;
+}
+
+.navItem a {
+    text-decoration: none;
+    color: #253d4e;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.contactInfo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #3bb77e;
+    font-weight: 700;
+}
+
+.mainBar {
+    padding: 15px 20px;
+}
+
+.logoImg {
+    max-width: 150px;
+}
+
+.searchBox {
+    display: flex;
+    align-items: center;
+    border: 2px solid #3bb77e;
+    border-radius: 5px;
+    height: 45px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.searchBox input {
+    border: none;
+    outline: none;
+    padding: 0 15px;
+    flex: 1;
+}
+
+.categoryDropdown {
+    border-left: 1px solid #eee;
+    padding: 0 15px;
+    white-space: nowrap;
+}
+
+.searchBtn {
+    background: transparent;
+    border: none;
+    padding: 0 15px;
+}
+
+.actionIcons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 25px;
+}
+
+.iconGroup {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.cartBadge {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: #3bb77e;
+    color: #fff;
+    font-size: 10px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 300px;
+    height: 100vh;
+    background: #fff;
+    transition: 0.4s ease;
+    z-index: 2000;
+    padding: 20px;
+    box-shadow: 2px 0 15px rgba(0,0,0,0.1);
+}
+
+.sidebarOpen {
+    left: 0;
+}
+
+.sidebarHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 15px;
+}
+
+.closeBtn {
+    background: none;
+    border: none;
+    font-size: 30px;
+    color: #ff4d4d;
+    cursor: pointer;
+}
+
+.sidebarLinks {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebarLinks li {
+    padding: 15px 0;
+    border-bottom: 1px solid #f9f9f9;
+}
+
+.sidebarLinks li a {
+    text-decoration: none;
+    color: #253d4e;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+    z-index: 1500;
+}
+
+.mobileToggle {
+    cursor: pointer;
+}
+
+@media (min-width: 2500px) {
+    .topBar, .mainBar {
+        max-width: 1800px;
+        margin: 0 auto;
+    }
+}
